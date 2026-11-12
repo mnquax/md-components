@@ -16,7 +16,7 @@ import { MdIconClose } from '../../packages/react/src/icons-material/MdIconClose
 import { MdLink } from '../../packages/react/src/link/MdLink';
 
 export default {
-  title: 'Components/Button',
+  title: 'Komponenter/Button',
   component: MdButton,
   parameters: {
     docs: {
