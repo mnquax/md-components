@@ -243,7 +243,7 @@ ErrorSecondary.args = {
 export const ErrorTertiary = Template.bind({});
 ErrorTertiary.args = {
   theme: 'danger-tertiary',
-  children: 'Advarselsknapp tertier',
+  children: 'Advarselsknapp tertiær',
   disabled: false,
   mode: 'medium',
   small: false,
@@ -283,7 +283,7 @@ ButtonWithTopIcon.args = {
 export const ButtonAsChild = Template.bind({});
 ButtonAsChild.args = {
   theme: 'primary',
-  children: 'asChild Button',
+  children: 'asChild-knapp',
   disabled: false,
   mode: 'medium',
   small: false,
