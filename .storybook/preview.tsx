@@ -36,14 +36,14 @@ export const parameters = {
   options: {
     storySort: {
       order: [
-        'Introduction',
+        'Introduksjon',
         ['Getting started', 'Contribute'],
-        'Components',
-        'Messages',
+        'Komponenter',
+        'Meldinger',
         'Chips',
-        'Form',
-        'Icons',
-        'Deprecated',
+        'Skjema',
+        'Ikoner',
+        'Utdatert',
       ],
     },
   },
