@@ -5,7 +5,7 @@ import type { MdIconProps } from '../../packages/react/src/icons-material/icon.m
 import type { StoryFn } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Icons/Chevron Forward',
+  title: 'Ikoner/Chevron Forward',
   component: MdIconChevronForward,
   parameters: {
     docs: {

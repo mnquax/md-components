@@ -6,7 +6,7 @@ import type { StoryFn } from '@storybook/react-webpack5';
 
 
 export default {
-  title: 'Icons/Arrow downward',
+  title: 'Ikoner/Arrow downward',
   component: MdIconArrowDownward,
   parameters: {
     docs: {

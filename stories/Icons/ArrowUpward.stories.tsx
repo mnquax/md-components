@@ -5,7 +5,7 @@ import type {  MdIconProps } from '../../packages/react/src/icons-material/icon.
 import type { StoryFn } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Icons/Arrow upward',
+  title: 'Ikoner/Arrow upward',
   component: MdIconArrowUpward,
   parameters: {
     docs: {

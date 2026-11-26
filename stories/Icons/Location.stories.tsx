@@ -6,7 +6,7 @@ import type { MdIconProps } from '../../packages/react/src/icons-material/icon.m
 import type { StoryFn } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Icons/Location',
+  title: 'Ikoner/Location',
   component: MdIconLocation,
   parameters: {
     docs: {

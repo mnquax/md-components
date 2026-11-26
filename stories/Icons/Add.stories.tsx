@@ -6,7 +6,7 @@ import type { StoryFn } from '@storybook/react-webpack5';
 
 
 export default {
-  title: 'Icons/Add',
+  title: 'Ikoner/Add',
   component: MdIconAdd,
   parameters: {
     docs: {

@@ -6,7 +6,7 @@ import type { MdIconProps } from '../../packages/react/src/icons-material/icon.m
 import type { StoryFn } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Icons/Keyboard Arrow Up',
+  title: 'Ikoner/Keyboard Arrow Up',
   component: MdIconKeyboardArrowUp,
   parameters: {
     docs: {

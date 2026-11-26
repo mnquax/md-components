@@ -5,7 +5,7 @@ import type { MdIconProps } from '../../packages/react/src/icons-material/icon.m
 import type { StoryFn } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Icons/Account circle',
+  title: 'Ikoner/Account circle',
   component: MdIconAccountCircle,
   parameters: {
     docs: {

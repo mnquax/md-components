@@ -6,7 +6,7 @@ import type { MdIconProps } from '../../packages/react/src/icons-material/icon.m
 import type { StoryFn } from '@storybook/react-webpack5';
 
 export default {
-  title: 'Icons/Collapse all',
+  title: 'Ikoner/Collapse all',
   component: MdIconCollapseAll,
   parameters: {
     docs: {
