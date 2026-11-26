@@ -8,7 +8,7 @@ import type { MdRadioGroupProps } from '../../packages/react/src/formElements/Md
 import Editorial from './docs/RadioGroup.mdx';
 
 export default {
-  title: 'Form/Radio/RadioGroup',
+  title: 'Skjema/Radio/RadioGroup',
   component: MdRadioGroup,
   parameters: {
     docs: {
@@ -55,7 +55,7 @@ export default {
         },
       },
       control: { type: 'object' },
-    },     
+    },
     options: {
       type: { name: 'array', required: true },
       description: 'Array with data for radio buttons',

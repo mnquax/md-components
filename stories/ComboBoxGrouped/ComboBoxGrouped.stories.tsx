@@ -10,7 +10,7 @@ import type { Args } from '@storybook/react-webpack5';
 import Editorial from './docs/ComboBoxGrouped.mdx';
 
 export default {
-  title: 'Form/ComboboxGrouped',
+  title: 'Skjema/ComboboxGrouped',
   component: MdComboBoxGrouped,
   parameters: {
     docs: {
@@ -95,7 +95,7 @@ export default {
         },
       },
       control: { type: 'object' },
-    },      
+    },
     disabled: {
       type: { name: 'boolean' },
       description: 'Is the Combobox disabled?',

@@ -10,7 +10,7 @@ import type { Args } from '@storybook/react-webpack5';
 import Editorial from './docs/ComboBox.mdx';
 
 export default {
-  title: 'Form/Combobox',
+  title: 'Skjema/Combobox',
   component: MdComboBox,
   parameters: {
     docs: {

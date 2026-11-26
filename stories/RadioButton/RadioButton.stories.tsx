@@ -8,7 +8,7 @@ import type { MdRadioButtonProps } from '../../packages/react/src/formElements/M
 import Editorial from './docs/RadioButton.mdx';
 
 export default {
-  title: 'Form/Radio/RadioButton',
+  title: 'Skjema/Radio/RadioButton',
   component: MdRadioButton,
   parameters: {
     docs: {

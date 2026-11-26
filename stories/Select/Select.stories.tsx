@@ -9,7 +9,7 @@ import type { Args } from '@storybook/react-webpack5';
 import Editorial from './docs/Select.mdx';
 
 export default {
-  title: 'Form/Select',
+  title: 'Skjema/Select',
   component: MdSelect,
   parameters: {
     docs: {
