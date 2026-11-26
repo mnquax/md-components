@@ -64,6 +64,6 @@ export const DescriptionListItem: StoryFn<typeof MdDescriptionListItem> = args =
 };
 
 DescriptionListItem.args = {
-  label: 'Label 1',
-  children: 'Value 1',
+  label: 'Term 1',
+  children: 'Beskrivelse',
 };
