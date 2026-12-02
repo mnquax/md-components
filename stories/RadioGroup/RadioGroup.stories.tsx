@@ -165,25 +165,26 @@ RadioGroup.args = {
   options: [
     {
       value: '1',
-      text: 'Option 1',
+      text: 'Alternativ 1',
     },
     {
       value: '2',
-      text: 'Option 2',
+      text: 'Alternativ 2',
     },
     {
       value: '3',
-      text: 'Option 3',
+      text: 'Alternativ 3',
     },
   ],
-  label: 'Example radio group',
+  label: 'Gruppe med radiobuttons',
   labels: {
     helpTextFor: 'Hjelpetekst for',
   },
   value: '2',
   disabled: false,
   direction: 'horizontal',
-  helpText: 'This is a help text!',
+  helpText:
+    'Dette er en hjelpetekst som kommer frem når man trykker på hjelpeikonet (?), og som dytter tekstboksen ned.',
   error: false,
-  errorText: 'This is an error text!',
+  errorText: 'Feilmelding med forklaring og løsning.',
 };
