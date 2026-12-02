@@ -3,10 +3,10 @@ import { Title, Subtitle, Description, Controls, Primary, Markdown } from '@stor
 import React from 'react';
 import { useArgs } from 'storybook/preview-api';
 import Readme from '../../packages/css/src/formElements/combobox/README.md';
+import Editorial from './docs/ComboBox.mdx';
 import MdComboBox from '../../packages/react/src/formElements/MdComboBox';
 import MdIconCalendarMonth from '../../packages/react/src/icons-material/MdIconCalendarMonth';
 import type { Args } from '@storybook/react-webpack5';
-import Editorial from './docs/ComboBox.mdx';
 
 export default {
   title: 'Skjema/Combobox',
@@ -29,7 +29,7 @@ export default {
       description: {
         component:
           // eslint-disable-next-line quotes
-          "A component for combobox.<br/>Can handle single or mulitple selections. For single selection set `value` to a string, for multiselect, set `value` to an array of strings.<br/><br/>`import { MdComboBox } from '@miljodirektoratet/md-react'`",
+          "`import { MdComboBox } from '@miljodirektoratet/md-react'`",
       },
     },
   },
@@ -259,12 +259,12 @@ export const Single = Template.bind({});
 
 Multi.args = {
   options: [
-    { value: 'optionA', text: 'A option' },
-    { value: 'optionB', text: 'B option' },
-    { value: 'optionC', text: 'Et valg' },
+    { value: 'optionA', text: 'Valg A' },
+    { value: 'optionB', text: 'Valg B' },
+    { value: 'optionC', text: 'Valg C' },
     { value: 'optionD', text: 'Et annet valg som er litt langt' },
   ],
-  value: ['optionA', 'optionC'],
+  value: ['optionA', 'optionD'],
   onSelectOption: () => {},
   defaultOptions: [],
   label: 'Label',
@@ -272,9 +272,12 @@ Multi.args = {
     helpTextFor: 'Hjelpetekst for',
     reset: 'Nullstill',
     openClose: 'Åpne/Lukke',
-  },    
+  },
   disabled: false,
   mode: 'medium',
+  helpText:
+    'Dette er en hjelpetekst som kommer frem når man trykker på hjelpeikonet (?), og som dytter tekstboksen ned.',
+  supportText: 'Dette er en hjelpetekst',
   prefixIcon: true,
   errorText: '',
   error: false,
@@ -285,21 +288,22 @@ Multi.args = {
 
 Single.args = {
   options: [
-    { value: 'optionA', text: 'A option' },
-    { value: 'optionB', text: 'B option' },
-    { value: 'optionC', text: 'Et valg' },
+    { value: 'optionA', text: 'Valg A' },
+    { value: 'optionB', text: 'Valg B' },
+    { value: 'optionC', text: 'Valg C' },
     { value: 'optionD', text: 'Et annet valg som er litt langt' },
   ],
   value: 'optionA',
   onSelectOption: () => {},
-  defaultOptions: [
-    { value: 'optionB', text: 'B option' },
-    { value: 'optionD', text: 'Et annet valg som er litt langt' },
-  ],
+  defaultOptions: [],
   label: 'Label',
   disabled: false,
   mode: 'medium',
+  helpText:
+    'Dette er en hjelpetekst som kommer frem når man trykker på hjelpeikonet (?), og som dytter tekstboksen ned.',
+  supportText: 'Dette er en hjelpetekst.',
   prefixIcon: true,
+  errorText: 'Feilmelding med forklaring og løsning.',
   error: true,
   hidePrefixIcon: false,
   allowReset: true,
