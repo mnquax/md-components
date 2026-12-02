@@ -5,7 +5,6 @@ import { useArgs } from 'storybook/preview-api';
 import Readme from '../../packages/css/src/formElements/combobox/README_GROUPED.md';
 import MdComboBoxGrouped from '../../packages/react/src/formElements/MdComboBoxGrouped';
 import MdIconCalendarMonth from '../../packages/react/src/icons-material/MdIconCalendarMonth';
-import MdIconSearch from '../../packages/react/src/icons-material/MdIconSearch';
 import type { Args } from '@storybook/react-webpack5';
 import Editorial from './docs/ComboBoxGrouped.mdx';
 
@@ -35,6 +34,18 @@ export default {
     },
   },
   argTypes: {
+    prefixIcon: {
+      type: { name: 'ReactNode' },
+      description:
+        'Prefix icon to apply before the input field. If no icon is set, the default search icon will be used. If `hidePrefixIcon` is set to `true`, no icon will be rendered.',
+      table: {
+        defaultValue: { summary: 'null' },
+        type: {
+          summary: 'DomElement | image | ReactNode',
+        },
+      },
+      control: { type: 'boolean' },
+    },
     options: {
       type: { name: 'array', required: true },
       description: 'Array with data objects for select options',
@@ -233,6 +244,7 @@ const Template = (args: Args) => {
         {...args}
         value={args.value}
         options={args.options}
+        prefixIcon={args.prefixIcon ? <MdIconCalendarMonth /> : null}
         onSelectOption={values => {
           handleSelect(values);
         }}
@@ -302,8 +314,7 @@ Multi.args = {
   },      
   disabled: false,
   mode: 'medium',
-  helpText: 'This is a help text',
-  prefixIcon: <MdIconSearch />,
+  prefixIcon: true,
   errorText: '',
   error: false,
   hidePrefixIcon: false,
@@ -325,10 +336,9 @@ Single.args = {
   },      
   disabled: false,
   mode: 'medium',
-  helpText: 'This is a help text',
-  prefixIcon: <MdIconCalendarMonth />,
-  errorText: 'This is an example of an error text',
+  prefixIcon: true,
   error: true,
+  hidePrefixIcon: false,
   allowReset: true,
   flip: false,
   hideSeparatorLine: false,
