@@ -108,7 +108,7 @@ const Template = (args: MdRadioButtonProps) => {
 
 export const RadioButton = Template.bind({});
 RadioButton.args = {
-  label: 'Example radio button',
+  label: 'Radio button',
   id: 'radiobutton_id',
   checked: true,
   value: 'radio_value',
