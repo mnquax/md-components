@@ -29,7 +29,7 @@ export default {
       description: {
         component:
           // eslint-disable-next-line quotes
-          "A component for combobox.<br/>Can handle single or mulitple selections. For single selection set `value` to a string, for multiselect, set `value` to an array of strings.<br/><br/>`import { MdComboBoxGrouped } from '@miljodirektoratet/md-react'`",
+          "`import { MdComboBoxGrouped } from '@miljodirektoratet/md-react'`",
       },
     },
   },
@@ -259,41 +259,41 @@ export const Single = Template.bind({});
 
 const options = [
   {
-    label: 'Group 1',
+    label: 'Gruppe 1',
     icon: <MdIconCalendarMonth style={{ color: 'var(--mdPrimaryColor)' }} />,
     values: [
       {
-        text: 'group 1 value a',
+        text: 'Gruppe 1, valg A',
         value: 'group1a',
       },
       {
-        text: 'group 1 value b',
+        text: 'Gruppe 1, valg B',
         value: 'group1b',
       },
     ],
   },
   {
-    label: 'Group 2',
+    label: 'Gruppe 2',
     values: [
       {
-        text: 'group 2 value a',
+        text: 'Gruppe 2, valg A',
         value: 'group2a',
       },
       {
-        text: 'group 2 value b',
+        text: 'Gruppe 2, valg B',
         value: 'group2b',
       },
     ],
   },
   {
-    label: 'Group 3',
+    label: 'Gruppe 3',
     values: [
       {
-        text: 'group 3 value a',
+        text: 'Gruppe 3, valg A',
         value: 'group3a',
       },
       {
-        text: 'group 3 value b',
+        text: 'Gruppe 3, valg B',
         value: 'group3b',
       },
     ],
@@ -302,7 +302,6 @@ const options = [
 
 Multi.args = {
   options: options,
-  // value: ['group1a', 'group3b'],
   value: [],
   onSelectOption: () => {},
   defaultOptions: [],
@@ -311,9 +310,11 @@ Multi.args = {
     helpTextFor: 'Hjelpetekst for',
     reset: 'Nullstill',
     openClose: 'Åpne/Lukke',
-  },      
+  },
   disabled: false,
   mode: 'medium',
+  helpText:
+    'Dette er en hjelpetekst som kommer frem når man trykker på hjelpeikonet (?), og som dytter tekstboksen ned.',
   prefixIcon: true,
   errorText: '',
   error: false,
@@ -333,10 +334,13 @@ Single.args = {
     helpTextFor: 'Hjelpetekst for',
     reset: 'Nullstill',
     openClose: 'Åpne/Lukke',
-  },      
+  },
   disabled: false,
   mode: 'medium',
+  helpText:
+    'Dette er en hjelpetekst som kommer frem når man trykker på hjelpeikonet (?), og som dytter tekstboksen ned.',
   prefixIcon: true,
+  errorText: 'Feilmelding med forklaring og løsning.',
   error: true,
   hidePrefixIcon: false,
   allowReset: true,
