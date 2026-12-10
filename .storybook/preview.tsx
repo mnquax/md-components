@@ -37,7 +37,7 @@ export const parameters = {
     storySort: {
       order: [
         'Introduksjon',
-        ['Getting started', 'Contribute'],
+        ['Kom i gang', 'Bidra'],
         'Komponenter',
         'Meldinger',
         'Chips',
