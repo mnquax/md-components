@@ -13,7 +13,7 @@ export default {
       description: {
         component:
           // eslint-disable-next-line quotes
-          "Delete icon. Color can be inherited from parent, or set directly on the component. In addition to the properties presented here, the component accepts all standard attributes of a HTML SVG element.<br/><br/>`import { MdIconDelete } from '@miljodirektoratet/md-react'`",
+          "`import { MdIconDelete } from '@miljodirektoratet/md-react'` <br/><br/> Delete-ikon. Farge kan arves fra parent-komponent, eller settes direkte på komponenten selv. I tillegg til egenskapene som listes her, godtar komponenten alle standardattributter for et HTML `SVG`-element.",
       },
     },
   },

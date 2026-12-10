@@ -11,7 +11,7 @@ export default {
       description: {
         component:
           // eslint-disable-next-line quotes
-          "Swap / sort inactive icon. Color can be inherited from parent, or set directly on the component. In addition to the properties presented here, the component accepts all standard attributes of a HTML SVG element.<br/><br/>`import { MdIconSwapVert } from '@miljodirektoratet/md-react'`",
+          "`import { MdIconSwapVert } from '@miljodirektoratet/md-react'` <br/><br/> Swap- / sorter-ikon. Farge kan arves fra parent-komponent, eller settes direkte på komponenten selv. I tillegg til egenskapene som listes her, godtar komponenten alle standardattributter for et HTML `SVG`-element.",
       },
     },
   },
