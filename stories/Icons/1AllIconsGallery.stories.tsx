@@ -1,5 +1,6 @@
 import { Title, Subtitle, Description, Primary, Controls } from '@storybook/addon-docs/blocks';
 import React from 'react';
+import Editorial from './docs/Icons.mdx'; 
 import { MdIconAccountCircle } from '../../packages/react/src/icons-material/MdIconAccountCircle';
 import { MdIconAdd } from '../../packages/react/src/icons-material/MdIconAdd';
 import { MdIconArrowBackward } from '../../packages/react/src/icons-material/MdIconArrowBackward';
@@ -61,13 +62,14 @@ export default {
             <Title />
             <Subtitle />
             <Description />
+            <Editorial />
             <Primary />
             <Controls />
           </>
         );
       },
       description: {
-        component: 'A gallery of all available icons.<br/>We have switched to Material Symbols for our icons.',
+        component: '',
       },
     },
   },
